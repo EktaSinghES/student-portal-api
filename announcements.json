@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Mid Semester Exam Schedule Released",
+    "body": "The mid semester examination schedule has been published on the student portal. Exams will begin from October 15.",
+    "date": "2026-10-01",
+    "category": "Exams",
+    "important": true
+  },
+  {
+    "id": 2,
+    "title": "Guest Lecture on Artificial Intelligence",
+    "body": "Dr. Rakesh Sharma from IIT Delhi will deliver a guest lecture on AI in Auditorium 2 on Monday at 11 AM.",
+    "date": "2026-10-03",
+    "category": "Events",
+    "important": false
+  },
+  {
+    "id": 3,
+    "title": "Assignment Submission Deadline Extended",
+    "body": "The deadline for Mobile Application Development assignment has been extended to Friday midnight.",
+    "date": "2026-10-05",
+    "category": "Academics",
+    "important": true
+  },
+  {
+    "id": 4,
+    "title": "Campus Placement Drive - Infosys",
+    "body": "Infosys will conduct campus recruitment next week. Eligible students must register through the placement portal.",
+    "date": "2026-10-07",
+    "category": "Placements",
+    "important": true
+  },
+  {
+    "id": 5,
+    "title": "Library Timing Updated",
+    "body": "The central library will now remain open until 10 PM on weekdays for exam preparation.",
+    "date": "2026-10-02",
+    "category": "General",
+    "important": false
+  },
+  {
+    "id": 6,
+    "title": "Hackathon Registration Open",
+    "body": "Students interested in participating in the Annual Coding Hackathon can register on the portal.",
+    "date": "2026-10-08",
+    "category": "Events",
+    "important": false
+  },
+  {
+    "id": 7,
+    "title": "Holiday Notice",
+    "body": "The university will remain closed on October 12 due to a public holiday.",
+    "date": "2026-10-09",
+    "category": "General",
+    "important": false
+  },
+  {
+    "id": 8,
+    "title": "Project Proposal Submission",
+    "body": "Final year students must submit their project proposal before October 20.",
+    "date": "2026-10-10",
+    "category": "Academics",
+    "important": true
+  }
+]
